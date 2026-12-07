@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematical Quizzes ชุดที่ 1</title>
+    <link rel="stylesheet" href="quiz1.css">
+</head>
+<body>
+    <header>
+        <h1>Mathematical Quizzes</h1>
+    </header>
+
+    <nav>
+        <p style="text-align: center;">
+            <a href="../index.html">| หน้าหลัก |</a>
+            <a href="../contact.html">| การติดต่อ |</a>
+        </p>
+    </nav>
+
+    <article>
+        
+        <script src="quiz1.js"></script>
+        
+        <h2 style="text-align: center;">Mathematical Quizzes ชุดที่ 1 </h2>
+        <a href="../index.html">| กลับหน้าหลัก |</a>
+        <p>ควิซมี 5 ข้อเป็นควิซตอบคำถามเกี่ยวกับคณิตศาสตร์แบบง่าย ผู้ใช้สามารถทำข้อสอบโดยกดที่ปุ่ม Start แล้วตอบคำถามครบทุกข้อก่อนกดปุ่ม Finish และ Submit ตามลำดับจะทำให้ทราบผลคะแนน นอกจากนี้ผู้ใช้สามารถทราบผลคะแนนในรูปแบบร้อยละหรือเกรดโดยกดปุ่ม Analyze หรือ Grade หากผู้ใช้ต้องการทำการทดสอบใหม่สามารถกดปุ่ม Reset และ กดปุ่ม Start เพื่อทำข้อสอบอีกรอบได้</p>
+        <hr>
+        <p style="text-align: center;">กดปุ่ม Start เพื่อเริ่มทำการทดสอบ</p>
+        <div style="text-align: center;">
+            <button class='button' id='start_btn' onclick='start_button()'>Start</button>
+        </div>
+
+        <h3>ข้อที่ 1</h3>
+        <h3 style="text-align: center;">5 + 10 * 20 = ?</h3>
+        <div style="text-align: center;">
+            <button class='button' id='btn11' onclick='true_answer1()' disabled>205</button>
+            <button class='button' id='btn12' onclick='false_answer1()'disabled>300</button>
+        </div>
+        <p>คะแนนข้อที่ 1 </p>
+        <p id="point_score1">-</p>
+
+        <hr>
+
+        <h3>ข้อที่ 2</h3>
+        <h3 style="text-align: center;">2**5 + 1 * 5 = ?</h3>
+        <div style="text-align: center;">
+            <button class='button' id='btn21' onclick='false_answer2()' disabled>64</button>
+            <button class='button' id='btn22' onclick='true_answer2()' disabled>37</button>
+        </div>
+        <p>คะแนนข้อที่ 2 </p>
+        <p id="point_score2">-</p>
+
+        <hr>
+
+        <h3>ข้อที่ 3</h3>
+        <h3 style="text-align: center;">( 5 ** 2 ) + 5 * 6 + 5 = ?</h3>
+        <div style="text-align: center;">
+            <button class='button' id='btn31' onclick='true_answer3()' disabled>60</button>
+            <button class='button' id='btn32' onclick='false_answer3()' disabled>80</button>
+        </div>
+        <p>คะแนนข้อที่ 3 </p>
+        <p id="point_score3">-</p>
+
+        <hr>
+
+        <h3>ข้อที่ 4</h3>
+        <h3 style="text-align: center;">9 + 11 * 2 = ?</h3>
+        <div style="text-align: center;">
+            <button class='button' id='btn41' onclick='false_answer4()' disabled>40</button>
+            <button class='button' id='btn42' onclick='true_answer4()' disabled>31</button>
+        </div>
+        <p>คะแนนข้อที่ 4 </p>
+        <p id="point_score4">-</p>
+
+        <hr>
+
+        <h3>ข้อที่ 5</h3>
+        <h3 style="text-align: center;">3 * 5 * 2 - 5 / 5 * 2 = ?</h3>
+        <div style="text-align: center;">
+            <button class='button' id='btn51' onclick='true_answer5()' disabled>28</button>
+            <button class='button' id='btn52' onclick='false_answer5()' disabled>-18</button>
+        </div>
+        <p>คะแนนข้อที่ 5 </p>
+        <p id="point_score5">-</p>
+
+        <div style="text-align: center;">
+            <button class='button' id="finish_btn" onclick='finish_quiz()' disabled>Finish</button>
+        </div>
+
+        <hr>
+
+        <h2>ผลการสอบ</h2>
+        <button class='button' id="submit_btn" onclick='submit_score()' disabled>Submit</button>
+        <button class='button' id="analyze_btn" onclick='analyze_score()' disabled>Analyze</button>
+        <button class='button' id="grade_btn" onclick='grade_rating()' disabled>Grade</button>
+        <p>คะแนนรวม</p> 
+        <p id="total_score">-</p>
+        <p>ร้อยละ</p>
+        <p id="percent_score">-</p>
+        <p>เกรด</p>
+        <p id="grade">-</p>
+
+        <hr>
+        <p style="text-align: center;">กดปุ่ม Reset เพื่อเริ่มการทดสอบอีกครั้ง หรือ กดกลับหน้าหลักเพื่อดูหน้าอื่นๆ ได้ที่ <a href="../index.html">| กลับหน้าหลัก |</a></p>
+        <div style="text-align: center;">
+            <button class='button' id='reset_btn' onclick='reset_answer()' disabled>Reset</button>
+        </div>
+        
+    </article>
+    <footer>
+        <p style="text-align: center;">2026 Kunanon Surasorn Mathematical Quizzes</p>
+    </footer>
+</body>
+</html>

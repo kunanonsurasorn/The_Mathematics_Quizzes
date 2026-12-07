@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematical Quizzes ชุดที่ 2</title>
+    <link rel="stylesheet" href="quiz2.css">
+</head>
+<body>
+    <header>
+        <h1>Mathematical Quizzes</h1>
+    </header>
+
+    <nav>
+        <p style="text-align: center;">
+            <a href="../index.html">| หน้าหลัก |</a>
+            <a href="../contact.html">| การติดต่อ |</a>
+        </p>
+    </nav>
+
+    <article>
+        
+        <script src="quiz2.js"></script>
+        
+        <h2 style="text-align: center;">Mathematical Quizzes ชุดที่ 2 </h2>
+        <a href="../index.html">| กลับหน้าหลัก |</a>
+        <p>ควิซมี 5 ข้อเป็นควิซตอบคำถามเกี่ยวกับคณิตศาสตร์แบบง่าย ผู้ใช้สามารถทำข้อสอบโดยกดที่ปุ่ม Start แล้วตอบคำถามครบทุกข้อก่อนกดปุ่ม Finish และ Submit ตามลำดับจะทำให้ทราบผลคะแนน หากผู้ใช้ต้องการทำการทดสอบใหม่สามารถกดปุ่ม Reset และ กดปุ่ม Start เพื่อทำข้อสอบอีกรอบได้</p>
+        <hr>
+        <p style="text-align: center;">กดปุ่ม Start เพื่อเริ่มทำการทดสอบ</p>
+        <div style="text-align: center;">
+            <button class='button' id='start_btn' onclick='start_button()'>Start</button>
+        </div>
+
+        <h3>ข้อที่ 1</h3>
+        <h3 style="text-align: center;">10 * 10 + 20 * 5  = <input type="number" id="quiz2_answer_input1" disabled placeholder="กรอกตัวเลขที่นี้"></h3>
+        <div style="text-align: center;">
+            <button class='button' id="quiz2_check_answer1" onclick="check_answer1()" disabled>Answer</button>
+        </div>
+        <p>คะแนนข้อที่ 1</p>
+        <p id="quiz2_point_score1">-</p>
+
+        <h3>ข้อที่ 2</h3>
+        <h3 style="text-align: center;">9 ** 2 + 11 + 8  = <input type="number" id="quiz2_answer_input2" disabled placeholder="กรอกตัวเลขที่นี้"></h3>
+        <div style="text-align: center;">
+            <button class='button' id="quiz2_check_answer2" onclick="check_answer2()" disabled>Answer</button>
+        </div>
+        <p>คะแนนข้อที่ 2</p>
+        <p id="quiz2_point_score2">-</p>
+
+        <h3>ข้อที่ 3</h3>
+        <h3 style="text-align: center;">20 * 5 + 2 / 2  = <input type="number" id="quiz2_answer_input3" disabled placeholder="กรอกตัวเลขที่นี้"></h3>
+        <div style="text-align: center;">
+            <button class='button' id="quiz2_check_answer3" onclick="check_answer3()" disabled>Answer</button>
+        </div>
+        <p>คะแนนข้อที่ 3</p>
+        <p id="quiz2_point_score3">-</p>
+
+        <h3>ข้อที่ 4</h3>
+        <h3 style="text-align: center;">12 + 8 / 2 + 4  = <input type="number" id="quiz2_answer_input4" disabled placeholder="กรอกตัวเลขที่นี้"></h3>
+        <div style="text-align: center;">
+            <button class='button' id="quiz2_check_answer4" onclick="check_answer4()" disabled>Answer</button>
+        </div>
+        <p>คะแนนข้อที่ 4</p>
+        <p id="quiz2_point_score4">-</p>
+
+        <h3>ข้อที่ 5</h3>
+        <h3 style="text-align: center;">2 ** 5 + 18 * 9  = <input type="number" id="quiz2_answer_input5" disabled placeholder="กรอกตัวเลขที่นี้"></h3>
+        <div style="text-align: center;">
+            <button class='button' id="quiz2_check_answer5" onclick="check_answer5()" disabled>Answer</button>
+        </div>
+        <p>คะแนนข้อที่ 5</p>
+        <p id="quiz2_point_score5">-</p>
+
+        <div style="text-align: center;">
+            <button class='button' id="finish_btn" onclick='finish_button()' disabled>Finish</button>
+            <p>คะแนนรวม</p>
+            <p id="quiz2_total_score">-</p>
+        </div>
+
+        <hr>
+        <p style="text-align: center;">กดปุ่ม Reset เพื่อเริ่มการทดสอบอีกครั้ง หรือ กดกลับหน้าหลักเพื่อดูหน้าอื่นๆ ได้ที่ <a href="../index.html">| กลับหน้าหลัก |</a></p>
+        <div style="text-align: center;">
+            <button class='button' id='reset_btn' onclick='reset_button()' disabled>Reset</button>
+        </div>
+        
+    </article>
+    <footer>
+        <p style="text-align: center;">2026 Kunanon Surasorn Mathematical Quizzes</p>
+    </footer>
+</body>
+</html>

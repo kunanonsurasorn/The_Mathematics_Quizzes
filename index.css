@@ -1,0 +1,85 @@
+body {
+    background-color:darkblue;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    overflow-wrap: anywhere;
+}
+
+header {
+    background-color: darkblue;
+    color: azure;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+nav {
+    background-color: azure;
+    color: darkblue;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+    overflow-wrap: anywhere;
+}
+
+article {
+    background-color: azure;
+    color: darkblue;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    background-color: darkblue;
+    color: azure;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.button {
+    cursor: pointer;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 30px;
+    font-size: 25px;
+    margin-bottom: 5px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 5px;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+h3 {
+    font-size: 30px;
+}
+
+p {
+    font-size: 25px;
+}
